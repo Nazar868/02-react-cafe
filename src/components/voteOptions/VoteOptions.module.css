@@ -1,0 +1,10 @@
+.container { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 28px; }
+.button { min-width: 105px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 17px; border: 1px solid transparent; border-radius: 10px; cursor: pointer; font-size: 13px; font-weight: 700; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 7px 16px rgba(40, 30, 20, .09); }
+.button:focus-visible { outline: 3px solid #b89b7b; outline-offset: 3px; }
+.button span { font-size: 16px; }
+.good { color: #42634b; background: #edf4ed; border-color: #dce9dc; }
+.neutral { color: #80653e; background: #f7f1e6; border-color: #eee3d1; }
+.bad { color: #995b52; background: #f8eeeb; border-color: #f0dfda; }
+.reset { color: #77716a; background: #fff; border-color: #e8e2da; }
+@media (max-width: 440px) { .button { min-width: calc(50% - 6px); } }
