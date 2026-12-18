@@ -1,0 +1,7 @@
+.container { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; padding: 20px 22px; border: 1px solid #eee8df; border-radius: 14px; background: #fcfaf7; }
+.stat { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 10px 0; color: #756d63; font-size: 13px; }
+.stat strong { color: #332d26; font-variant-numeric: tabular-nums; }
+.total { border-top: 1px solid #eae3d9; font-weight: 700; }
+.positive { border-top: 1px solid #eae3d9; color: #527657; font-weight: 700; }
+.positive strong { color: #527657; }
+@media (max-width: 420px) { .container { grid-template-columns: 1fr; } }
