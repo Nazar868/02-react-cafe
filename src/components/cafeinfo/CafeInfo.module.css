@@ -1,0 +1,4 @@
+.container { text-align: center; margin-bottom: 30px; }
+.icon { display: grid; place-items: center; width: 58px; height: 58px; margin: 0 auto 18px; border-radius: 18px; background: #f3ede4; font-size: 28px; }
+.title { margin: 0; color: #30281f; font-family: Georgia, "Times New Roman", serif; font-size: clamp(30px, 6vw, 40px); font-weight: 600; letter-spacing: -.045em; }
+.description { max-width: 340px; margin: 12px auto 0; color: #82796f; font-size: 14px; line-height: 1.65; }
